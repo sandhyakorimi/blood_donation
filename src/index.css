@@ -1,0 +1,59 @@
+:root {
+  --primary-color: #e63946;
+  --secondary-color: #f1faee;
+  --accent-color: #457b9d;
+  --text-color: #1d1d1d;
+  --bg-color: #ffffff;
+}
+
+[data-theme="dark"] {
+  --primary-color: #e63946;
+  --secondary-color: #1d1d1d;
+  --accent-color: #a8dadc;
+  --text-color: #f1faee;
+  --bg-color: #121212;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: var(--accent-color);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.card {
+  background-color: var(--secondary-color);
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+input, select {
+  padding: 0.5rem;
+  width: 100%;
+  margin: 0.5rem 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
