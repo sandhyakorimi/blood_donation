@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import LandingPage from './pages/LandingPage';
 import LoginRegister from './pages/LoginRegister';
-import DonorDashboard from './pages/DonorDashboard';
+import DonorDashboard from './pages/DonorDashBoard';
 import RecipientDashboard from './pages/RecipientDashboard';
 import AdminDashboard from './pages/AdminDashboard';
 import DonorFinder from './pages/DonorFinder';
